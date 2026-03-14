@@ -1,3 +1,6 @@
+https://scratch.mit.edu/projects/1289809890
+play directly using this link.
+
 Hey guys Darshan vijay here, I made this game cause I was bored and wanted to learn while I make the game(yeah I am just a begineer in coding lol ). The process of making the game was just as fun to play the errors i made resulted in getting funny out puts and fixing the error was really fun. Tats it hope you enjoy the game ill add new thinks if am bored again. BYE!!!!!!
 **How to Play**
 
